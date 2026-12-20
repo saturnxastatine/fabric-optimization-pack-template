@@ -11,7 +11,7 @@ A simple and easy tutorial for making a Minecraft FPS modpack specifically for F
 
 ## Main Steps (To make a functioning modpack)
 
-1. Step 1: Put the core optimization mods as well as overlays which build the not so complete modpack. Here is the provided modlist:
+1. Step 1: Download the core optimization mods with overlays provided. Which build the not so complete modpack. Here is the provided modlist:
    1.1). [**Sodium**](https://modrinth.com) (by CaffeineMC team)
    1.2). [**Lithium**](https://modrinth.com) (by CaffeineMC team)
    1.3). [**ImmediatelyFast**](https://modrinth.com) (by RaphiMC)
@@ -28,4 +28,6 @@ A simple and easy tutorial for making a Minecraft FPS modpack specifically for F
    1.14). [**Reese's Sodium Options**](https://modrinth.com) (by FlashyReese)
    1.15). [**Yet Another Config Lib (YACL)**](https://modrinth.com) (by isxander)
 
-   After you have installed these mods including 2 api and lib mods. Most of the
+   After you have installed these mods including 2 api and lib mods. Most of the mods will be compatible with each other.
+
+2. Step 2: Create a folder called mods and then drag all the downloaded .jar mods into the folder. After dragging the mods into the folder right-click the mods folder and if your in windows 11 (like me) you can find some thing called "Compress to" in which hover over the area and you can see the options. Click Compress to Zip and wait for the compression to finish. After its finished right click the zip folder and rename the folder to whatever you want (Gold Optimized, Silver Optimized, etc.) which after finishing naming the modpack you basically finished the modpack (optional but you can create a folder named config and drop the config.txt folder but i wont explain it in this tutorial.)  
